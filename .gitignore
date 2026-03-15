@@ -1,0 +1,8 @@
+runs/
+snapshots/
+artifacts/
+cache/
+import_reports/
+*.pyc
+__pycache__/
+.DS_Store
